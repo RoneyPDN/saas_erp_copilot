@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+anthropic
+python-dotenv
+presidio-analyzer
+presidio-anonymizer
+spacy
+python-multipart
